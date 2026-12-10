@@ -1,0 +1,6 @@
+{
+  "name": "FindBack",
+  "description": "Autonomous multi-agent AI lost and found recovery platform with multimodal photo intake, semantic matching, voice concierge, anti-fraud ownership verification, campus map, and finder rewards.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
